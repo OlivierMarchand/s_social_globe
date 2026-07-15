@@ -1,0 +1,8 @@
+{
+  "name": "sephora-social-globe",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
